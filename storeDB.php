@@ -18,7 +18,7 @@ $lname = $_POST["lastName"];
 
 $address = $_POST["streetAddress"];
 $city = $_POST["city"];
-$state = $_POST["state"];
+$state = $_POST["state"]; 
 
 $country = $_POST["country"];
 $zip = $_POST["zipCode"];
